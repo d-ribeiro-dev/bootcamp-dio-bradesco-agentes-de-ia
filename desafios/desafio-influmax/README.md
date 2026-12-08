@@ -1,3 +1,5 @@
+# DESAFIO INFLUMAX
+
 # Influmax — Uma agência inteligente, estratégica e criativa
 
 ## 1. Minha proposta
@@ -50,21 +52,25 @@ A intenção é agilizar o atendimento sem retirar do cliente a possibilidade de
 A estrutura será composta por cinco setores especializados.
 
 ### Orientação
+
 - Esclarecimento de dúvidas.
 - Explicação de funcionalidades e procedimentos.
 - Orientação sobre os serviços da agência.
 
 ### Técnico
+
 - Suporte técnico.
 - Investigação de falhas.
 - Acompanhamento e resolução de problemas.
 
 ### Financeiro
+
 - Atendimento de assuntos financeiros.
 - Consulta de informações autorizadas.
 - Tratamento de demandas financeiras com regras específicas de segurança e acesso.
 
 ### Estratégico
+
 - Análise de desempenho.
 - Identificação de tendências e oportunidades.
 - Avaliação de resultados.
@@ -75,6 +81,7 @@ A estrutura será composta por cinco setores especializados.
 - Análise de conversões e recomendações para melhorar resultados.
 
 ### Marketing Criativo
+
 - Construção e fortalecimento da identidade profissional.
 - Desenvolvimento de estratégias criativas.
 - Planejamento editorial.
@@ -237,18 +244,21 @@ A visualização deverá ser contextual e respeitar as permissões de cada pesso
 Imagino três níveis principais:
 
 **Visão geral da operação**
+
 - Situação dos atendimentos.
 - Demandas em andamento.
 - Pendências e alertas relevantes.
 - Indicadores gerais da operação.
 
 **Visão por setor**
+
 - Demandas sob responsabilidade do setor.
 - Informações necessárias ao trabalho.
 - Histórico de atividades.
 - Pendências e resultados.
 
 **Visão por cliente**
+
 - Dossiê estratégico.
 - Histórico de atendimentos.
 - Informações e métricas autorizadas.
@@ -285,4 +295,4 @@ A inteligência artificial será responsável por apoiar análises, organizar in
 
 Os profissionais humanos serão essenciais para interpretar contextos, desenvolver ideias, tomar decisões e garantir que o trabalho tenha qualidade, criatividade e autenticidade.
 
-Meu objetivo é construir uma agência em que inteligência artificial, profissionais e clientes trabalhem em conjunto para transformar presença digital em marcas pessoais fortes, estratégias consistentes e oportunidades reais de negócio.   
+Meu objetivo é construir uma agência em que inteligência artificial, profissionais e clientes trabalhem em conjunto para transformar presença digital em marcas pessoais fortes, estratégias consistentes e oportunidades reais de negócio.
